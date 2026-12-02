@@ -1,10 +1,12 @@
 {
-  "version":"3.8.5.570",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.8.5.570.exe",
+  "version":"3.9.0.100",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.100.exe",
   "notes": [
-    "Added CashBox / Drawer Manual Opening [Ctrl + D]",
-    "Solved Z-Report Cash Flow Bug",
-    "Introduced Image in Item Search [F5]",
-    "Activated Weight Tracking During Sales"
+     "Refactored Returns to Wallet",
+     "Added Sell With Returns Wallet",
+    "Added the Invoicing Cost & Price Effects",
+    "Added the Sell with Returns",
+    "Added the Stock Capture at End of Day",
+    "Added Auto-Stock Capture on Cashier Session End"
   ]
 }
