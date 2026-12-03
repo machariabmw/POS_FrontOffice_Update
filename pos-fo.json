@@ -1,12 +1,10 @@
 {
-  "version":"3.9.0.100",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.100.exe",
+  "version":"3.9.0.200",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.200.exe",
   "notes": [
-     "Refactored Returns to Wallet",
+     "Refactored Sales With Returns Wallet",
      "Added Sell With Returns Wallet",
-    "Added the Invoicing Cost & Price Effects",
-    "Added the Sell with Returns",
-    "Added the Stock Capture at End of Day",
-    "Added Auto-Stock Capture on Cashier Session End"
+     "Improved Visuals of Check-Out Page",
+     "Added Auto-Stock Capture on Cashier Session End"
   ]
 }
