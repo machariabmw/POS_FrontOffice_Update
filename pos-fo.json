@@ -1,10 +1,11 @@
 {
-  "version":"3.9.0.200",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.200.exe",
+  "version":"3.9.0.300",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.300.exe",
   "notes": [
      "Refactored Sales With Returns Wallet",
      "Added Sell With Returns Wallet",
-     "Improved Visuals of Check-Out Page",
-     "Added Auto-Stock Capture on Cashier Session End"
+     "Now Captures Org. Date of Holding a Sale",
+    "Allows 100% Loyalty Points Redeeming",
+    "Allows Reprinting of Z-Report"
   ]
 }
