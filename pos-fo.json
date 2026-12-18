@@ -1,11 +1,12 @@
 {
-  "version":"3.9.0.300",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.300.exe",
+  "version":"3.9.0.400",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.400.exe",
   "notes": [
-     "Refactored Sales With Returns Wallet",
-     "Added Sell With Returns Wallet",
-     "Now Captures Org. Date of Holding a Sale",
-    "Allows 100% Loyalty Points Redeeming",
-    "Allows Reprinting of Z-Report"
+    "      ============================",
+    "PLEASE UPDATE YOUR BLUE (RayMac DB Manager APP FIRST!)",
+    "      ============================",
+     "Refactored How Held Sales Are Handled",
+    "Allows Optional Concealing of Cashier Z-Report Values",
+    "Allows Reprinting of Z-Report (CONCEALED ONLY)"
   ]
 }
