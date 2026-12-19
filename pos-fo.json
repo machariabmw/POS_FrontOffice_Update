@@ -1,10 +1,8 @@
 {
-  "version":"3.9.0.400",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.400.exe",
+  "version":"3.9.0.500",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.500.exe",
   "notes": [
-    "      ============================",
-    "PLEASE UPDATE YOUR BLUE (RayMac DB Manager APP FIRST!)",
-    "      ============================",
+    "Refactored Cashier Z-Report Analysis",
      "Refactored How Held Sales Are Handled",
     "Allows Optional Concealing of Cashier Z-Report Values",
     "Allows Reprinting of Z-Report (CONCEALED ONLY)"
