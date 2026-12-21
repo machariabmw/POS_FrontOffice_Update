@@ -1,10 +1,12 @@
 {
-  "version":"3.9.0.500",
-  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.500.exe",
+  "version":"3.9.0.600",
+  "url":"https://github.com/machariabmw/POS_FrontOffice_Update/releases/download/v3.8.3/RayMacFrontOffice3.9.0.600.exe",
   "notes": [
-    "Refactored Cashier Z-Report Analysis",
-     "Refactored How Held Sales Are Handled",
-    "Allows Optional Concealing of Cashier Z-Report Values",
-    "Allows Reprinting of Z-Report (CONCEALED ONLY)"
+    "Introduced Dynamic Admin Settings For Secondary POS Capabilities",
+    "Allowed Dynamic Choosing of Held Sale(s) Alteration",
+    "Added Optional Lock of Session if There Are Any Pending Held Sales",
+    "Added Lockable Quick Item Search Capability",
+    "Added Dynamic Printing of Z-Report Values",
+    "Created Predefined Presets for Auto Selection"
   ]
 }
